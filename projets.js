@@ -30,7 +30,7 @@ const PROJETS = [
   {
     "nom": "Mes skills",
     "texte": "Les skills Claude Code que j’utilise, dont celui qui travaille pendant que je dors.",
-    "lien": "https://github.com/MaXelDev/claude-skills",
+    "lien": "skills.html",
     "bouton": "Voir les skills",
     "couleur": "#a78bfa",
     "icone": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.200\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 14.500A8.500 8.500 0 1 1 9.500 4 7 7 0 0 0 20 14.500z\"/></svg>",
