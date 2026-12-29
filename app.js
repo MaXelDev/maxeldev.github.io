@@ -5,7 +5,7 @@ G.innerHTML=PROJETS.map(p=>`<button><span class="case">${p.icone}</span>${p.nom}
 // Barre : 4 projets au plus, puis la grille. Un projet ouvert hors de la barre y prend la dernière place.
 [...G.children].forEach((b,i)=>b.style.setProperty('--c1',PROJETS[i].couleur));
 const tout=PROJETS.length>PLACES+1;
-Dk.innerHTML='<button class="case"></button>'.repeat(tout?PLACES:PROJETS.length)+(tout?'<button class="case" aria-label="Tous les projets" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2.5"/><rect x="13" y="3" width="8" height="8" rx="2.5"/><rect x="3" y="13" width="8" height="8" rx="2.5"/><rect x="13" y="13" width="8" height="8" rx="2.5"/></svg></button>':'');
+Dk.innerHTML='<button class="case"></button>'.repeat(tout?PLACES:PROJETS.length)+(tout?'<button class="case" aria-label="'+$('#tt').textContent+'" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2.5"/><rect x="13" y="3" width="8" height="8" rx="2.5"/><rect x="3" y="13" width="8" height="8" rx="2.5"/><rect x="13" y="13" width="8" height="8" rx="2.5"/></svg></button>':'');
 const B=[...Dk.children].slice(0,tout?PLACES:undefined),O=[...S.children];
 function va(i){
   n=mod(i);const p=PROJETS[n];
