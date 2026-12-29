@@ -34,6 +34,6 @@ const PROJETS = [
     "bouton": "Voir les skills",
     "couleur": "#a78bfa",
     "icone": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.200\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 14.500A8.500 8.500 0 1 1 9.500 4 7 7 0 0 0 20 14.500z\"/></svg>",
-    "objet": "<div class=\"term\"><div><em>/night</em> <span>travaille la nuit</span></div><div><em>/memoire</em> <span>se souvient</span></div><div><em>/reel</em> <span>fait la vidéo</span></div><div><em>/buffer</em> <span>la publie</span></div></div>"
+    "objet": "<div class=\"term\"><img src=\"m/claude-code.webp\" alt=\"Claude Code : on tape /night et le skill apparaît\" width=\"964\" height=\"576\"></div>"
   }
 ];

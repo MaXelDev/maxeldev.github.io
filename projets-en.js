@@ -9,4 +9,4 @@
   if (alt) p.objet = p.objet.replace(/alt="[^"]*"/, `alt="${alt}"`);
 });
 Object.assign(PROJETS[2], {objet: PROJETS[2].objet.replace("Un QCM de réseaux ouvert sur un PC", "A networking quiz open on a PC").replace("La fenêtre de Cheat Claude répond : réponse B, DNS", "The Cheat Claude window answers: B, DNS")});
-Object.assign(PROJETS[3], {nom: "My skills", objet: PROJETS[3].objet.replace("travaille la nuit", "works at night").replace("se souvient", "remembers").replace("fait la vidéo", "makes the video").replace("la publie", "posts it")});
+Object.assign(PROJETS[3], {nom: "My skills", objet: PROJETS[3].objet.replace("Claude Code : on tape /night et le skill apparaît", "Claude Code: type /night and the skill shows up")});
